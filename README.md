@@ -51,7 +51,7 @@ Q1 and Q3 give the same numbers as the dashboard, which is how I checked it.
 ## What I'd do next
 
 - Compare loan applications received with approvals by company size. The report only shows approved loans, so I can't tell why micro approvals fell.
-- Add the earlier years of QDB's report to see if the micro gap keeps closing.
+- QDB has published these reports since 2017, so I'd add the earlier years to see if the micro gap keeps closing.
 - Connect Power BI to the database, so the dashboard and the SQL use the same source.
 
 ## How to run it
